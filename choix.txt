@@ -1,0 +1,43 @@
+Choix du 2026-12-05 — 55 actus examinées
+Profil de lecture : mémoire (26 sujets appris)
+Tri par gemini/gemini-3-flash-preview
+
+RETENUES
+1. [positif] importance 5 · intérêt 10 · score 9.0 — Neural4D previews N4D 3.0, plans readable 3D lettering (ProVideo Coalition, cinema)
+2. [positif] importance 4 · intérêt 10 · score 8.6 — NiSi JetMag Pro Matte Box Released – 140g Clamp-On Design, Detachable Carbon Fiber Flag and Magnetic Filter Support (CineD, cinema)
+3. [positif] importance 4 · intérêt 10 · score 8.6 — Netflix's Animator Shared a Behind-the-Scenes Look at Steps (80 Level, 3d)
+4. [positif] importance 4 · intérêt 10 · score 8.6 — Nodevember 2026: Highlights From Annual Procedural Art Challenge (80 Level, 3d)
+5. [neutre] importance 6 · intérêt 8 · score 7.2 — La NSA pousse le post-quantique, c'est le moment de vérifier vos serveurs (Korben, tech)
+
+ÉCARTÉES (les mieux notées)
+- importance 5 · intérêt 10 — How “Primetime” Was Shot – ALEXA 35 at ISO 6400, a 16mm Print, DV Hidden Cameras and a 1982 Tube Camera (CineD) → limite par catégorie
+- importance 4 · intérêt 9 — CVP Cine Broadcast – The Convergence: Free London Event on Cinema Cameras in Live Production, December 7–11 (CineD) → au-delà de 5 sujets
+- importance 4 · intérêt 9 — OWC Releases ThunderBay Dual Thunderbolt 5 RAID Enclosure and Dock (ProVideo Coalition) → limite par catégorie
+- importance 5 · intérêt 9 — Blender Survey 2026: Results (Blender) → limite par catégorie
+- importance 3 · intérêt 8 — Give Your Models More Detail With This Extensive Fastener Library (80 Level) → au-delà de 5 sujets
+- importance 4 · intérêt 8 — Wireshark 5 - Démasquer ce logiciel qui cause un peu trop sur votre réseau (Korben) → au-delà de 5 sujets
+- importance 5 · intérêt 8 — Adobe Film & TV Fund Names First 10 Filmmakers – $1 Million in Direct Grants and New Advisory Board (CineD) → limite par catégorie
+- importance 4 · intérêt 8 — Hollyland Introduces Solidcom SE 2 Intercom With 1.9 GHz DECT (ProVideo Coalition) → limite par catégorie
+- importance 5 · intérêt 7 — iPhone Duo : Apple revendique 400 000 applications optimisées, mais il reste du travail (Numerama) → au-delà de 5 sujets
+- importance 4 · intérêt 7 — Just Send the Email: How a Micro-Budget Film Made It to Criterion (No Film School) → au-delà de 5 sujets
+- importance 3 · intérêt 7 — I Found a 35-Year-Old Manuscript in My Garage. I Had 17 Days to Turn It Into My First Feature Film (No Film School) → au-delà de 5 sujets
+- importance 4 · intérêt 7 — KAT Walk C3 Ultra Review - Good VR Treadmill, Great Price (UploadVR) → au-delà de 5 sujets
+
+SOURCES
+- franceinfo : 28 récents (sur 28)
+- Le Monde : 16 récents (sur 16)
+- Futura Sciences : 29 récents (sur 50)
+- Good News Network : 8 récents (sur 50)
+- Positive News : EN ÉCHEC (HTTP 403)
+- Numerama : 15 récents (sur 15)
+- Next : 14 récents (sur 50)
+- Korben : 2 récents (sur 40)
+- No Film School : 11 récents (sur 30)
+- CineD : 4 récents (sur 20)
+- ProVideo Coalition : 5 récents (sur 10)
+- Blender : 1 récents (sur 9)
+- 80 Level : 10 récents (sur 10)
+- Road to VR : 2 récents (sur 10)
+- UploadVR : 4 récents (sur 64)
+- Réalité-Virtuelle : 12 récents (sur 15)
+- jeuxvideo.com : 19 récents (sur 20)
