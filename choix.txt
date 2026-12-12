@@ -1,0 +1,43 @@
+Choix du 2026-12-12 — 51 actus examinées
+Profil de lecture : mémoire (26 sujets appris)
+Tri par gemini/gemini-3-flash-preview
+
+RETENUES
+1. [positif] importance 6 · intérêt 9 · score 8.8 — Contrôler un jeu vidéo par la pensée : la réalité des interfaces cerveau-ordinateur Roblox, Fortnite, VRChat… Les nouveaux métavers où tout le monde veut sa place (Réalité-Virtuelle, vr)
+2. [positif] importance 5 · intérêt 9 · score 8.4 — Playing with Avid Media Composer’s Ready to Play (ProVideo Coalition, cinema)
+3. [positif] importance 5 · intérêt 9 · score 8.4 — Olo - Le bureau BeOS revient sous Linux, en Rust (Korben, tech)
+4. [positif] importance 5 · intérêt 9 · score 8.4 — Free High-Speed Filmmaking Course on MZed – Lesson 1: Same-Day Super Slow Motion at 670 fps (CineD, cinema)
+5. [positif] importance 6 · intérêt 8 · score 8.2 — OpenAI s’installe à Shanghai pour préparer ses appareils IA (Next, tech)
+
+ÉCARTÉES (les mieux notées)
+- importance 4 · intérêt 9 — Tutorial: Animation In Blender For Complete Beginners (80 Level) → au-delà de 5 sujets
+- importance 4 · intérêt 9 — How to Build Game-Ready 3D Model of WWII RAF Pilot in Unreal Engine (80 Level) → au-delà de 5 sujets
+- importance 5 · intérêt 9 — IMAX, Dolby Cinema, Infinity Vision : quelle est la meilleure technologie pour Avengers Doomsday et Dune 3 ? (Numerama) → au-delà de 5 sujets
+- importance 4 · intérêt 8 — Neuromancer - Le roman culte des hackers enfin adapté en série (Korben) → au-delà de 5 sujets
+- importance 4 · intérêt 8 — Filmstro PRO for Mac Released – Adaptive Music with Keyframes in a Native Desktop App (CineD) → au-delà de 5 sujets
+- importance 4 · intérêt 8 — Has The Gap Between Video Game Acting and Movies Been Erased by 'GTA 6'? (No Film School) → au-delà de 5 sujets
+- importance 5 · intérêt 8 — Piratage de GitHub - On connaît enfin les détails (Korben) → au-delà de 5 sujets
+- importance 7 · intérêt 2 — Explosions dans une usine en Serbie: "plus de 1 000" blessés pris en charge dans les établissements de santé de Belgrade, selon le ministère de la Santé (franceinfo) → doublon (même histoire)
+- importance 7 · intérêt 2 — Les photos et vidéos impressionnantes de l'explosion dans une usine d'armement en Serbie, qui a fait au moins 1 000 blessés (franceinfo) → doublon (même histoire)
+- importance 5 · intérêt 7 — Des chercheurs fixent une balise de 0,06 gramme sur un colibri : 38 jours plus tard, ils découvrent qu'il a parcouru 6 526 kilomètres (Futura Sciences) → au-delà de 5 sujets
+- importance 4 · intérêt 7 — Best New Game Reveals From The Game Awards 2026 (80 Level) → au-delà de 5 sujets
+- importance 5 · intérêt 7 — YouTube Takes a Stand Against AI-Generated Music – No Subscription Payouts, Singing Voice Detection and AI Labels (CineD) → au-delà de 5 sujets
+
+SOURCES
+- franceinfo : 30 récents (sur 30)
+- Le Monde : 16 récents (sur 16)
+- Futura Sciences : 31 récents (sur 50)
+- Good News Network : aucun article récent (sur 50)
+- Positive News : EN ÉCHEC (HTTP 403)
+- Numerama : 15 récents (sur 15)
+- Next : 16 récents (sur 50)
+- Korben : 10 récents (sur 40)
+- No Film School : 10 récents (sur 30)
+- CineD : 5 récents (sur 20)
+- ProVideo Coalition : 1 récents (sur 10)
+- Blender : aucun article récent (sur 9)
+- 80 Level : 10 récents (sur 10)
+- Road to VR : 2 récents (sur 10)
+- UploadVR : 6 récents (sur 64)
+- Réalité-Virtuelle : 9 récents (sur 15)
+- jeuxvideo.com : 20 récents (sur 20)
