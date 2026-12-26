@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "genere_a": "2026-12-26T13:45:36+01:00",
+  "mots": 893,
+  "modele": "gemini/gemini-3-flash-preview",
+  "mode": "normal",
+  "tri": {
+    "ok": true,
+    "modele": "gemini/gemini-3-flash-preview",
+    "actus": 43,
+    "retenues": 5,
+    "calme": false,
+    "profil": "memoire"
+  },
+  "perso": {
+    "lignes": 0
+  },
+  "consignes": 1,
+  "origine": "sonnette",
+  "audio": true,
+  "voix": "gemini:Achird",
+  "duree_s": 285,
+  "reveil_mp3": true,
+  "telegram": true
+}

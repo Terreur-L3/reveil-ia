@@ -1,0 +1,43 @@
+Choix du 2026-12-26 — 43 actus examinées
+Profil de lecture : mémoire (26 sujets appris)
+Tri par gemini/gemini-3-flash-preview
+
+RETENUES
+1. [positif] importance 7 · intérêt 10 · score 9.8 — Osmo Film Set MCP Lets AI Agents Control ARRI, RED and Sony Cameras (CineD, cinema)
+2. [positif] importance 5 · intérêt 10 · score 9.0 — « J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui déléguer (presque) tout (Numerama, tech)
+3. [positif] importance 5 · intérêt 9 · score 8.4 — Free nablet Extension Brings Sony FX5 X-OCN Footage to Final Cut Pro (CineD, cinema)
+4. [positif] importance 7 · intérêt 4 · score 6.8 — Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria (Good News Network, positif)
+5. [neutre] importance 4 · intérêt 8 · score 6.4 — Distrobox - Toutes les distros Linux dans votre terminal (Korben, tech)
+
+ÉCARTÉES (les mieux notées)
+- importance 6 · intérêt 9 — FCC Bans Import and Sale of XTRA Cameras and WaveGo Drones (CineD) → limite par catégorie
+- importance 8 · intérêt 5 — EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés (Le Monde) → au-delà de 5 sujets
+- importance 1 · intérêt 7 — Upgrade Your Sony Cameras With These On-Sale Sigma Zoom Lenses (No Film School) → ignoré (hors sujet ou sans intérêt)
+- importance 5 · intérêt 7 — 5 minutes d'IA pour faire douter tonton Je-sais-tout (Korben) → au-delà de 5 sujets
+- importance 3 · intérêt 7 — How to Find Every Major PC VR Mod in One Place (Road to VR) → au-delà de 5 sujets
+- importance 7 · intérêt 4 — Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño (franceinfo) → au-delà de 5 sujets
+- importance 7 · intérêt 4 — Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces (Le Monde) → au-delà de 5 sujets
+- importance 3 · intérêt 7 — 'Ebenezer': Creating A New Take On A Classic Tale (No Film School) → limite par catégorie
+- importance 3 · intérêt 7 — Review: Detail Pro app for iPad/iPhone for inboard dual-cam recordings, with built-in teleprompter (ProVideo Coalition) → limite par catégorie
+- importance 3 · intérêt 6 — Harry Potter : où revoir la saga des films en France avant la série HBO ? (Numerama) → doublon (même histoire)
+- importance 3 · intérêt 6 — "Harry Potter" : un retour à l'école des sorciers qui tient toutes ses promesses (franceinfo) → sous les seuils d'importance et d'intérêt
+- importance 3 · intérêt 6 — Jay Duplass, cinéaste de la débrouille, signe son grand retour avec « The Baltimorons. Noël à Baltimore » (Le Monde) → sous les seuils d'importance et d'intérêt
+
+SOURCES
+- franceinfo : 28 récents (sur 29)
+- Le Monde : 16 récents (sur 16)
+- Futura Sciences : 21 récents (sur 50)
+- Good News Network : 7 récents (sur 50)
+- Positive News : EN ÉCHEC (HTTP 403)
+- Numerama : 15 récents (sur 15)
+- Next : 1 récents (sur 50)
+- Korben : 3 récents (sur 40)
+- No Film School : 7 récents (sur 30)
+- CineD : 3 récents (sur 20)
+- ProVideo Coalition : 1 récents (sur 10)
+- Blender : aucun article récent (sur 9)
+- 80 Level : 1 récents (sur 10)
+- Road to VR : 3 récents (sur 10)
+- UploadVR : 1 récents (sur 64)
+- Réalité-Virtuelle : 2 récents (sur 15)
+- jeuxvideo.com : 14 récents (sur 20)
